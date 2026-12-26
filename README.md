@@ -76,6 +76,16 @@
 
 ---
 
+## Live Motion Preview
+
+<p align="center">
+  <a href="https://annoris.github.io/lumenpitch/">
+    <img src="docs/lumenpitch-demo.gif" alt="LumenPitch — AI Presentation Studio & Slide Generation Live Demo" width="100%" />
+  </a>
+</p>
+
+---
+
 ## Why LumenPitch?
 
 Most AI presentation builders lock your sensitive documents inside proprietary clouds, force you into rigid cookie-cutter layouts, and charge recurring per-seat subscriptions on top of marked-up token costs.
