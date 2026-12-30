@@ -16,7 +16,6 @@
   <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Python_3.11-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.11" /></a>
   <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Electron-191970?style=for-the-badge&amp;logo=Electron&amp;logoColor=white" alt="Electron" /></a>
   <a href="#supported-ai-providers--ecosystem"><img src="https://img.shields.io/badge/AI-Ollama_%7C_OpenAI_%7C_Claude_%7C_Gemini-6E56CF?style=for-the-badge" alt="Multi-LLM &amp; Local AI" /></a>
-  <a href="#support--crypto-sponsorship-solana"><img src="https://img.shields.io/badge/Solana_Sponsor-3HvUMC...zvBdm-14F195?style=for-the-badge&amp;logo=solana&amp;logoColor=black" alt="Solana Sponsorship" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-103d38?style=for-the-badge&amp;logoColor=c6f46a" alt="Proprietary License" /></a>
 </p>
 

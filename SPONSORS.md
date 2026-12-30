@@ -1,6 +1,5 @@
 # Sponsors & Institutional Patrons (`LumenPitch`)
 
-[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](#)
 [![License](https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-103d38?style=for-the-badge)](./LICENSE)
 
 **LumenPitch — AI-Powered Presentation Studio & Multi-LLM Deck Engine** is engineered with an uncompromising commitment to local-first AI privacy, 16+ LLM provider freedom, and schema-validated React/Tailwind slide generation.
