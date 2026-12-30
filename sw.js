@@ -4,7 +4,6 @@ const PRECACHE_URLS = [
   "./index.html",
   "./manifest.webmanifest",
   "./docs/images/lumenpitch-logo.svg",
-  "./docs/images/solana-pay-qr.png"
 ];
 
 self.addEventListener("install", (event) => {
