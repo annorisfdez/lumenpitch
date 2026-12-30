@@ -9,8 +9,8 @@
 <p><i>From raw ideas, documents, and web research to executive-grade slide decks — powered by your choice of Local AI or Cloud LLMs.</i></p>
 
 <p>
-  <a href="https://annoris.github.io/lumenpitch/"><img src="https://img.shields.io/badge/LIVE_STUDIO-annoris.github.io%2Flumenpitch-c6f46a?style=for-the-badge&amp;logo=githubpages&amp;logoColor=103d38&amp;labelColor=103d38" alt="Live Interactive Studio" /></a>
-  <a href="https://github.com/annoris/lumenpitch/stargazers"><img src="https://img.shields.io/github/stars/annoris/lumenpitch?style=for-the-badge&amp;logo=github&amp;color=103d38&amp;labelColor=0a2925" alt="GitHub Stars" /></a>
+  <a href="https://annorisfdez.github.io/lumenpitch/"><img src="https://img.shields.io/badge/LIVE_STUDIO-annorisfdez.github.io%2Flumenpitch-c6f46a?style=for-the-badge&amp;logo=githubpages&amp;logoColor=103d38&amp;labelColor=103d38" alt="Live Interactive Studio" /></a>
+  <a href="https://github.com/annorisfdez/lumenpitch/stargazers"><img src="https://img.shields.io/github/stars/annoris/lumenpitch?style=for-the-badge&amp;logo=github&amp;color=103d38&amp;labelColor=0a2925" alt="GitHub Stars" /></a>
   <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Next.js_16-black?style=for-the-badge&amp;logo=next.js&amp;logoColor=white" alt="Next.js 16" /></a>
   <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /></a>
   <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Python_3.11-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.11" /></a>
@@ -20,23 +20,22 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/lumenpitch/"><b>🚀 Launch Live Interactive Studio</b></a> •
+  <a href="https://annorisfdez.github.io/lumenpitch/"><b>🚀 Launch Live Interactive Studio</b></a> •
   <a href="#why-lumenpitch">Why LumenPitch?</a> •
   <a href="#visual-showcase--platform-tour">Visual Tour</a> •
   <a href="#16-bundled-studio-templates-gallery">16 Templates</a> •
   <a href="#architecture--tech-stack">Architecture</a> •
-  <a href="#support--crypto-sponsorship-solana">Solana Support</a>
 </p>
 
 <hr />
 
 <p align="center">
-  <a href="https://annoris.github.io/lumenpitch/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80_CLICK_HERE_TO_LAUNCH_LIVE_INTERACTIVE_STUDIO-annoris.github.io%2Flumenpitch-c6f46a?style=for-the-badge&amp;logo=githubpages&amp;logoColor=103d38&amp;labelColor=103d38" alt="Launch Live Interactive Studio" height="44" />
+  <a href="https://annorisfdez.github.io/lumenpitch/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_CLICK_HERE_TO_LAUNCH_LIVE_INTERACTIVE_STUDIO-annorisfdez.github.io%2Flumenpitch-c6f46a?style=for-the-badge&amp;logo=githubpages&amp;logoColor=103d38&amp;labelColor=103d38" alt="Launch Live Interactive Studio" height="44" />
   </a>
 </p>
 
-<a href="https://annoris.github.io/lumenpitch/">
+<a href="https://annorisfdez.github.io/lumenpitch/">
   <img src="docs/images/dashboard.png" alt="LumenPitch Studio Workspace — Click to Launch Live Studio" width="100%" />
 </a>
 
@@ -45,7 +44,7 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://annoris.github.io/lumenpitch/">
+      <a href="https://annorisfdez.github.io/lumenpitch/">
         <img src="docs/images/dashboard.png" alt="1. Creative Studio Workspace" width="100%" />
       </a>
       <br />
@@ -53,7 +52,7 @@
       <sub>PDF/DOCX/PPTX ingestion, live web grounding &amp; instant deck library</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://annoris.github.io/lumenpitch/">
+      <a href="https://annorisfdez.github.io/lumenpitch/">
         <img src="docs/images/templates.png" alt="2. 16 Studio Design Systems (400+ Layouts)" width="100%" />
       </a>
       <br />
@@ -61,7 +60,7 @@
       <sub>Built-in certified themes + Custom <code>.pptx</code> Vision V2 Compiler</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://annoris.github.io/lumenpitch/">
+      <a href="https://annorisfdez.github.io/lumenpitch/">
         <img src="docs/images/setup.png" alt="3. 4-Step AI Provider Setup Wizard" width="100%" />
       </a>
       <br />
@@ -78,7 +77,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/lumenpitch/">
+  <a href="https://annorisfdez.github.io/lumenpitch/">
     <img src="docs/lumenpitch-demo.gif" alt="LumenPitch — AI Presentation Studio & Slide Generation Live Demo" width="100%" />
   </a>
 </p>
@@ -463,7 +462,7 @@ flowchart TB
 
 > [!IMPORTANT]
 > **Proprietary Showcase Repository (`All Rights Reserved`):**
-> - **Interactive Live Web & Mobile App Studio:** Explore the studio UI right now at **[https://annoris.github.io/lumenpitch/](https://annoris.github.io/lumenpitch/)**
+> - **Interactive Live Web & Mobile App Studio:** Explore the studio UI right now at **[https://annorisfdez.github.io/lumenpitch/](https://annorisfdez.github.io/lumenpitch/)**
 > - **Proprietary Source Code:** This public repository hosts the architectural showcase, visual tour, template gallery, and technical documentation. The full-stack source code (`servers/nextjs/`, `servers/fastapi/`, `electron/`, `templates/`, `scripts/`, `Dockerfile`, and `docker-compose.yml`) is proprietary intellectual property (**All Rights Reserved**).
 > - **Commercial Licensing:** For enterprise deployments, white-label licensing, or custom integrations, please contact the author directly. See [`LICENSE`](./LICENSE).
 
@@ -538,31 +537,6 @@ npm run test:security
 
 ---
 
-## Support & Crypto Sponsorship (Solana)
-
-### Sponsor Research & Showcase Development via Solana
-
-Building and maintaining an enterprise-grade, multi-LLM AI presentation studio requires continuous engineering across vision pipelines, layout compilers, and local AI runtimes.
-
-If you would like to **voluntarily sponsor LumenPitch's ongoing development** with a donation of any amount in **SOL** / **USDC-SPL**, you can contribute directly on the **Solana** network:
-
-<table>
-  <tr>
-    <td align="center" width="320">
-      <br />
-      <sub><b>Scan with Phantom, Solflare, Backpack, Coinbase, Binance, or Trust Wallet</b></sub>
-    </td>
-    <td valign="top">
-      <h4>Official Solana (SOL / USDC-SPL) Wallet Address</h4>
-      <pre><code></code></pre>
-      <p><b>1-Step QR Sponsorship:</b> Open your Solana wallet app, tap <b>Send / Scan QR</b>, and scan the official <b>Receive SOL</b> QR code on the left (or copy the wallet address above).</p>
-      <p><b>Note:</b> Voluntary sponsorships support ongoing R&amp;D and public showcase maintenance. They do not grant proprietary source code access or commercial usage rights. Commercial licensing is available exclusively via direct agreement with the author (see <a href="./LICENSE"><code>LICENSE</code></a>).</p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Roadmap
 
 - [x] **Multi-Provider LLM Engine** — 16+ cloud and local providers (Ollama, LM Studio, OpenAI, Anthropic, Gemini, Bedrock, Vertex, Azure, DeepSeek, OpenRouter, Cerebras).
@@ -592,7 +566,6 @@ If **LumenPitch** inspires your local AI presentation workflows:
 
 - **Give this repository a Star on GitHub** (top-right corner) — it helps more developers and creators discover LumenPitch!
 - **Share LumenPitch** on X (Twitter), Hacker News, Reddit (`r/LocalLLaMA`, `r/selfhosted`), and LinkedIn.
-- **Sponsor via Solana** (``) to support upcoming releases.
 
 ---
 
@@ -616,22 +589,22 @@ Built by **JAP INTERNATIONAL** — Local-First AI Automation Platforms for Small
 ### 🤖 AI & Local-First Business Automation
 | Project | What It Solves | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`aetheris`**](https://github.com/annoris/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annoris.github.io/aetheris/) |
-| [**`aurelia`**](https://github.com/annoris/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annoris.github.io/aurelia/) |
-| **`lumenpitch`** *(You are here)* | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annoris.github.io/lumenpitch/) |
-| [**`tabvento`**](https://github.com/annoris/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annoris.github.io/tabvento/) |
-| [**`trading-bauhaus-journal`**](https://github.com/annoris/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annoris.github.io/trading-bauhaus-journal/) |
+| [**`aetheris`**](https://github.com/annorisfdez/aetheris) | 77 AI Agents, 328 Skills & Local-First Automation Control Plane | Bun · Node · Ollama · MCP | [Live Demo ↗](https://annorisfdez.github.io/aetheris/) |
+| [**`aurelia`**](https://github.com/annorisfdez/aurelia) | Self-Hosted Business AI Automation, RAG, Workflows & Local CRM | React 18 · Express · Prisma | [Live Demo ↗](https://annorisfdez.github.io/aurelia/) |
+| **`lumenpitch`** *(You are here)* | AI Presentation Studio & Multi-LLM Slide Generation Engine | Next.js 16 · FastAPI · Electron | [Live Demo ↗](https://annorisfdez.github.io/lumenpitch/) |
+| [**`tabvento`**](https://github.com/annorisfdez/tabvento) | Autonomous AI Browser Automation Dashboard (Local-First BYOK) | Python · Playwright · SQLite | [Live Demo ↗](https://annorisfdez.github.io/tabvento/) |
+| [**`trading-bauhaus-journal`**](https://github.com/annorisfdez/trading-bauhaus-journal) | AI Trading Journal with Claude/OpenAI Analyst & OHLC Replay | Next.js 15 · TypeScript · SQLite | [Live Demo ↗](https://annorisfdez.github.io/trading-bauhaus-journal/) |
 
 ### 🎨 Creative Engineering & 60 FPS Web Showcases
 | Project | Experience & Motion Engineering | Stack | Live Demo |
 | :--- | :--- | :--- | :---: |
-| [**`kairo`**](https://github.com/annoris/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annoris.github.io/kairo/) |
-| [**`valence`**](https://github.com/annoris/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/valence/) |
-| [**`luma`**](https://github.com/annoris/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annoris.github.io/luma/) |
-| [**`valtor`**](https://github.com/annoris/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annoris.github.io/valtor/) |
-| [**`solterra`**](https://github.com/annoris/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annoris.github.io/solterra/) |
-| [**`moxie`**](https://github.com/annoris/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annoris.github.io/moxie/) |
-| [**`kineta`**](https://github.com/annoris/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annoris.github.io/kineta/) |
-| [**`solmora`**](https://github.com/annoris/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annoris.github.io/solmora/) |
+| [**`kairo`**](https://github.com/annorisfdez/kairo) | 60 FPS Spatial Web: Navier-Stokes Fluid, GLSL Shaders & Rapier 3D | Next.js 14 · Three.js · GLSL | [Live Demo ↗](https://annorisfdez.github.io/kairo/) |
+| [**`valence`**](https://github.com/annorisfdez/valence) | Zero-Bundler 60 FPS Awwwards Agency Template (MIT) | HTML5 · CSS3 · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/valence/) |
+| [**`luma`**](https://github.com/annorisfdez/luma) | Zero-Dependency Botanical Brand Experience + 106 BPM Web Audio Synth | HTML5 · CSS3 · Web Audio API | [Live Demo ↗](https://annorisfdez.github.io/luma/) |
+| [**`valtor`**](https://github.com/annorisfdez/valtor) | Luxury Automotive Digital Flagship — 60 FPS GSAP + SplitText | Vite · ES Modules · GSAP | [Live Demo ↗](https://annorisfdez.github.io/valtor/) |
+| [**`solterra`**](https://github.com/annorisfdez/solterra) | Luxury Desert Architecture Showcase — GSAP ScrollSmoother | React 19 · Vite 6 · Tailwind 4 | [Live Demo ↗](https://annorisfdez.github.io/solterra/) |
+| [**`moxie`**](https://github.com/annorisfdez/moxie) | Bold Social-First Creative Agency Experience — GSAP Inertia | Next.js 15 · React 19 · Lenis | [Live Demo ↗](https://annorisfdez.github.io/moxie/) |
+| [**`kineta`**](https://github.com/annorisfdez/kineta) | Locked-60fps Brutalist Editorial Showcase & Variable Font Physics | Vanilla JS · GSAP · Lenis | [Live Demo ↗](https://annorisfdez.github.io/kineta/) |
+| [**`solmora`**](https://github.com/annorisfdez/solmora) | Editorial Mediterranean E-Commerce Showcase (MIT, Zero-Deps) | HTML5 · CSS3 · Vanilla JS | [Live Demo ↗](https://annorisfdez.github.io/solmora/) |
 
-> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annoris**](https://github.com/annoris) — it helps other builders discover the ecosystem!
+> ⭐ **Enjoyed exploring this project?** Drop a **Star** on GitHub and check out the full portfolio at [**github.com/annorisfdez**](https://github.com/annorisfdez) — it helps other builders discover the ecosystem!
