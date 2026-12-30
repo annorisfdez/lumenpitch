@@ -16,7 +16,7 @@ The **LumenPitch — AI-Powered Presentation Studio & Multi-LLM Deck Engine** te
 - **Self-Hosted Privacy:** All runtime data (`APP_DATA_DIRECTORY`, `USER_CONFIG_PATH`, `DATABASE_URL`) is stored outside the Git working tree.
 - **Official Solana Treasury Verification:** The sole official Solana (`SOL` / `USDC-SPL`) payment and sponsorship wallet address associated with this project is:
   ```text
-  3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+  
   ```
   Always verify this exact address in [`SPONSORS.md`](../SPONSORS.md) and [`.github/FUNDING.yml`](./FUNDING.yml) before signing any transaction.
 

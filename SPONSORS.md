@@ -1,6 +1,6 @@
 # Sponsors & Institutional Patrons (`LumenPitch`)
 
-[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
+[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](#)
 [![License](https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-103d38?style=for-the-badge)](./LICENSE)
 
 **LumenPitch — AI-Powered Presentation Studio & Multi-LLM Deck Engine** is engineered with an uncompromising commitment to local-first AI privacy, 16+ LLM provider freedom, and schema-validated React/Tailwind slide generation.
@@ -12,16 +12,15 @@ We extend our gratitude to the AI agencies, enterprise consulting teams, Web3 tr
 ## Official Solana Sponsorship Treasury
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
 <p align="left">
-  <a href="https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm">
-    <img src="docs/images/solana-pay-qr.png" alt="Scan to Sponsor on Solana — 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" width="280" />
+  <a href="#">
   </a>
 </p>
 
-- **Direct Explorer Link:** [https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
+- **Direct Explorer Link:** [#](#)
 - **Licensing Terms:** See [`LICENSE`](./LICENSE). Voluntary sponsorships support ongoing R&D and showcase maintenance; commercial licensing requires a direct written agreement with the author.
 
 ---

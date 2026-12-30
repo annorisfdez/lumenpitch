@@ -550,13 +550,12 @@ If you would like to **voluntarily sponsor LumenPitch's ongoing development** wi
 <table>
   <tr>
     <td align="center" width="320">
-      <img src="docs/images/solana-pay-qr.png" width="280" alt="Official Receive SOL QR Code for 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm" />
       <br />
       <sub><b>Scan with Phantom, Solflare, Backpack, Coinbase, Binance, or Trust Wallet</b></sub>
     </td>
     <td valign="top">
       <h4>Official Solana (SOL / USDC-SPL) Wallet Address</h4>
-      <pre><code>3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm</code></pre>
+      <pre><code></code></pre>
       <p><b>1-Step QR Sponsorship:</b> Open your Solana wallet app, tap <b>Send / Scan QR</b>, and scan the official <b>Receive SOL</b> QR code on the left (or copy the wallet address above).</p>
       <p><b>Note:</b> Voluntary sponsorships support ongoing R&amp;D and public showcase maintenance. They do not grant proprietary source code access or commercial usage rights. Commercial licensing is available exclusively via direct agreement with the author (see <a href="./LICENSE"><code>LICENSE</code></a>).</p>
     </td>
@@ -594,7 +593,7 @@ If **LumenPitch** inspires your local AI presentation workflows:
 
 - **Give this repository a Star on GitHub** (top-right corner) — it helps more developers and creators discover LumenPitch!
 - **Share LumenPitch** on X (Twitter), Hacker News, Reddit (`r/LocalLLaMA`, `r/selfhosted`), and LinkedIn.
-- **Sponsor via Solana** (`3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`) to support upcoming releases.
+- **Sponsor via Solana** (``) to support upcoming releases.
 
 ---
 

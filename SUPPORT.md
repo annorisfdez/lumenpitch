@@ -9,15 +9,15 @@ You can voluntarily support ongoing research and showcase maintenance via **Sola
 ### Official Solana Wallet Address
 
 ```text
-3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm
+
 ```
 
 - **Network:** Solana Mainnet (`mainnet-beta`)
 - **Accepted Assets:**
   - **SOL** (Native Solana)
   - **USDC-SPL** (USD Coin on Solana — Mint: `EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`)
-- **Block Explorer:** [View on Solscan](https://solscan.io/account/3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm)
-- **QR Code:** See [`docs/images/solana-pay-qr.svg`](https://github.com/annoris/lumenpitch/blob/main/docs/images/solana-pay-qr.svg)
+- **Block Explorer:** [View on Solscan](#)
+- **QR Code:** See [``](https:)
 
 > **Note:** Voluntary sponsorships do not grant proprietary source code access or commercial rights. For commercial licensing inquiries, please contact the author directly (see [`LICENSE`](./LICENSE)).
 

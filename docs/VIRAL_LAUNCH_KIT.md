@@ -3,7 +3,7 @@
 > **Target Repository:** `https://github.com/annoris/lumenpitch`  
 > **Live Interactive Studio:** `https://annoris.github.io/lumenpitch/`  
 > **License:** Proprietary / All Rights Reserved  
-> **Official Solana Treasury:** `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`
+> **Official Solana Treasury:** ``
 
 ---
 
