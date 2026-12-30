@@ -415,23 +415,15 @@
         <div class="rounded-3xl border border-[#dfe6dd] bg-[#103d38] p-6 text-white flex flex-col justify-between">
           <div>
             <span class="rounded-full bg-[#c6f46a] px-3 py-1 text-[11px] font-bold text-[#103d38]">Contributor-Gated Source &amp; Desktop Runtime</span>
-            <h3 class="mt-3 font-syne text-xl font-bold">Protected Source Code &amp; Release Download Gate ($149 USD SOL)</h3>
-            <p class="text-sm text-emerald-100/90">Interactive local presentation studio preview.</p>
+            <h3 class="mt-3 font-syne text-xl font-bold">Interactive Presentation Studio Preview</h3>
+            <p class="text-sm text-emerald-100/90">Explore templates, slide layouts, and AI provider setup locally in your browser.</p>
             <div class="mt-4 rounded-2xl bg-[#0a2925] p-4 font-mono text-xs text-emerald-100 border border-white/10 space-y-2">
               <div class="flex items-center justify-between text-[11px] text-[#c6f46a]">
-                <span>🔒 PROTECTED REPOSITORY ACCESS GATE</span>
+                <span>STUDIO PREVIEW MODE</span>
                 <span>LOCAL PREVIEW</span>
               </div>
-              <div class="text-white font-semibold break-all">Wallet: </div>
-              <div class="text-emerald-200/80">Required Memo: gh:&lt;your-github-username&gt;</div>
-              
-              <div class="text-emerald-200/80">2. Submit txSig on GitHub → Automated RPC check unlocks git clone &amp; downloads</div>
+              <div class="text-emerald-200/80">Run locally to connect Ollama, OpenAI, Anthropic, or Gemini providers.</div>
             </div>
-          </div>
-          <div class="mt-5 flex flex-wrap gap-3">
-            <a href="https://github.com/annoris/lumenpitch/issues/new?template=claim-release-access.yml" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-2.5 text-xs font-semibold text-white hover:bg-white/10 transition">
-              <span>Submit Transaction Signature (txSig) →</span>
-            </a>
           </div>
         </div>
       </div>
@@ -636,10 +628,6 @@
       box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    function openSolanaModal() {}
-    function closeSolanaModal() {}
-    function copyWalletAddress() {}
-    function verifySolanaSignature() {}
 
     // Initialize studio views on load
     renderTemplateCards('workspace-template-grid', STUDIO_TEMPLATES);
