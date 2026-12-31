@@ -1,520 +1,156 @@
 <div align="center">
+  <img src="./docs/images/lumenpitch-logo.svg" alt="LumenPitch Logo" width="84" />
 
-<img src="docs/images/lumenpitch-logo.svg" width="88" height="88" alt="LumenPitch Logo" />
+  <h1>LumenPitch — AI Presentation Studio &amp; Multi-LLM Deck Engine</h1>
 
-<h1>LumenPitch</h1>
+  <p>
+    <strong>A privacy-first AI presentation workspace that turns raw ideas, documents, and web research into structured slide decks using 16 bundled design systems and your choice of local or cloud LLMs.</strong>
+  </p>
 
-<h3><b>The AI Presentation Studio &amp; Multi-LLM Deck Engine</b></h3>
+  <p>
+    <a href="https://annorisfdez.github.io/lumenpitch/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Flumenpitch-c6f46a?style=for-the-badge&labelColor=103d38" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/lumenpitch">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Flumenpitch-103d38?style=for-the-badge&labelColor=0a2925" alt="GitHub Repository" />
+    </a>
+  </p>
 
-<p><i>From raw ideas, documents, and web research to executive-grade slide decks — powered by your choice of Local AI or Cloud LLMs.</i></p>
-
-<p>
-  <a href="https://annorisfdez.github.io/lumenpitch/"><img src="https://img.shields.io/badge/LIVE_STUDIO-annorisfdez.github.io%2Flumenpitch-c6f46a?style=for-the-badge&amp;logo=githubpages&amp;logoColor=103d38&amp;labelColor=103d38" alt="Live Interactive Studio" /></a>
-  <a href="https://github.com/annorisfdez/lumenpitch/stargazers"><img src="https://img.shields.io/github/stars/annoris/lumenpitch?style=for-the-badge&amp;logo=github&amp;color=103d38&amp;labelColor=0a2925" alt="GitHub Stars" /></a>
-  <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Next.js_16-black?style=for-the-badge&amp;logo=next.js&amp;logoColor=white" alt="Next.js 16" /></a>
-  <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /></a>
-  <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Python_3.11-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python 3.11" /></a>
-  <a href="#architecture--tech-stack"><img src="https://img.shields.io/badge/Electron-191970?style=for-the-badge&amp;logo=Electron&amp;logoColor=white" alt="Electron" /></a>
-  <a href="#supported-ai-providers--ecosystem"><img src="https://img.shields.io/badge/AI-Ollama_%7C_OpenAI_%7C_Claude_%7C_Gemini-6E56CF?style=for-the-badge" alt="Multi-LLM &amp; Local AI" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary_%7C_All_Rights_Reserved-103d38?style=for-the-badge&amp;logoColor=c6f46a" alt="Proprietary License" /></a>
-</p>
-
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumenpitch/"><b>🚀 Launch Live Interactive Studio</b></a> •
-  <a href="#why-lumenpitch">Why LumenPitch?</a> •
-  <a href="#visual-showcase--platform-tour">Visual Tour</a> •
-  <a href="#16-bundled-studio-templates-gallery">16 Templates</a> •
-  <a href="#architecture--tech-stack">Architecture</a> •
-</p>
-
-<hr />
-
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumenpitch/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80_CLICK_HERE_TO_LAUNCH_LIVE_INTERACTIVE_STUDIO-annorisfdez.github.io%2Flumenpitch-c6f46a?style=for-the-badge&amp;logo=githubpages&amp;logoColor=103d38&amp;labelColor=103d38" alt="Launch Live Interactive Studio" height="44" />
-  </a>
-</p>
-
-<a href="https://annorisfdez.github.io/lumenpitch/">
-  <img src="docs/images/dashboard.png" alt="LumenPitch Studio Workspace — Click to Launch Live Studio" width="100%" />
-</a>
-
-<br />
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://annorisfdez.github.io/lumenpitch/">
-        <img src="docs/images/dashboard.png" alt="1. Creative Studio Workspace" width="100%" />
-      </a>
-      <br />
-      <b>1. Creative Studio Workspace</b><br />
-      <sub>PDF/DOCX/PPTX ingestion, live web grounding &amp; instant deck library</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://annorisfdez.github.io/lumenpitch/">
-        <img src="docs/images/templates.png" alt="2. 16 Studio Design Systems (400+ Layouts)" width="100%" />
-      </a>
-      <br />
-      <b>2. 16 Studio Design Systems (400+ Layouts)</b><br />
-      <sub>Built-in certified themes + Custom <code>.pptx</code> Vision V2 Compiler</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://annorisfdez.github.io/lumenpitch/">
-        <img src="docs/images/setup.png" alt="3. 4-Step AI Provider Setup Wizard" width="100%" />
-      </a>
-      <br />
-      <b>3. 4-Step AI Provider Setup Wizard</b><br />
-      <sub>16+ Local &amp; Cloud LLMs (Ollama, OpenAI, Claude, Gemini, ComfyUI, SearXNG)</sub>
-    </td>
-  </tr>
-</table>
-
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-16-0a2925?style=for-the-badge&logo=nextdotjs&logoColor=c6f46a" alt="Next.js 16" />
+    <img src="https://img.shields.io/badge/FastAPI-Python%203.11-009688?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Electron-Desktop%20Ready-191970?style=for-the-badge&logo=electron&logoColor=FFFFFF" alt="Electron" />
+    <img src="https://img.shields.io/badge/LLMs-Ollama%20%7C%20OpenAI%20%7C%20Claude%20%7C%20Gemini-6E56CF?style=for-the-badge&labelColor=0a2925" alt="Multi-LLM" />
+  </p>
 </div>
 
 ---
-
-## Live Motion Preview
-
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumenpitch/">
-    <img src="docs/lumenpitch-demo.gif" alt="LumenPitch — AI Presentation Studio & Slide Generation Live Demo" width="100%" />
-  </a>
-</p>
-
----
-
-## Why LumenPitch?
-
-Most AI presentation builders lock your sensitive documents inside proprietary clouds, force you into rigid cookie-cutter layouts, and charge recurring per-seat subscriptions on top of marked-up token costs.
-
-**LumenPitch** flips the paradigm. It is a self-hosted, privacy-first **AI Presentation Studio** combining a modern **Next.js 16** slide editor, a high-concurrency **FastAPI + SQLModel** generation engine, a **Template V2 Vision compiler** that turns any `.pptx` into reusable schema-validated layouts, and a native **Electron** desktop runtime.
-
-| Capability | Cloud SaaS Slide Tools | Generic Markdown-to-Slide Scripts | **LumenPitch Studio** |
-| :--- | :--- | :--- | :--- |
-| **Data & Document Privacy** | Uploaded to 3rd-party multi-tenant cloud | Local, but no document parsing pipeline | **100% Self-Hosted** (Local SQLite/DB + LiteParse OCR/PDF ingestion) |
-| **LLM Freedom (BYOK & Local)** | Locked to vendor's default model | Limited API hooks | **16+ Providers**: Ollama, LM Studio, OpenAI, Claude, Gemini, Bedrock, DeepSeek, OpenRouter, vLLM |
-| **Generation Modes** | Single rigid flow | Static Markdown | **Dual Engine**: **Standard Mode** (outline review + certified layouts) & **Smart Mode** (real-time streaming adaptive UI) |
-| **Custom `.pptx` Ingestion** | Manual recreation required | Not supported | **Template V2 Vision Pipeline**: Multi-pass VLM compiler converts real PPTX decks into structured, editable layouts |
-| **Image & Asset Pipeline** | Paid credits required | Manual image links | **ComfyUI, OpenAI, Gemini, Open WebUI, Pexels, Pixabay** + automated icon hydration |
-| **Live Web Grounding** | Often paywalled | None | **SearXNG (Self-Hosted), Tavily, Exa, Brave Search, Serper** |
-| **Agent Integration (MCP)** | Closed ecosystem | None | **Built-in Model Context Protocol (MCP) Server** exposing generation tools to AI agents |
-
----
-
-## Visual Showcase & Platform Tour
-
-> [!NOTE]
-> All screenshots below are captured directly from a real, authenticated local LumenPitch installation (`1440×1000` viewport). Empty libraries and unconfigured provider states reflect a clean out-of-the-box setup with zero fabricated company data or hardcoded keys.
-
-### 1. The Creative Studio Workspace (`My Workspace`)
-
-![LumenPitch Workspace and Presentation Library](docs/images/dashboard.png)
-
-The **LumenPitch Creative Studio** (`servers/nextjs/app/(presentation-generator)/dashboard`) serves as your central command center:
-- **Hero Launchpad ("From Idea to Impact"):** Jump straight into presentation creation with document uploads (PDF, DOCX, PPTX, TXT via `@llamaindex/liteparse`), custom instructions, slide count controls, and live web-grounding toggles.
-- **Dual Creation Entry Points:**
-  - **Create with AI:** Launch the guided LLM pipeline (outline generation, template pairing, and schema-driven slide hydration).
-  - **Start from Scratch:** Open the interactive canvas editor immediately using any certified layout.
-- **Presentation Library & Instant Search:** Filter decks by title or summary, sort chronologically, and toggle between visual grid cards and compact executive list views.
-- **Zero-Barrier Exploration:** Browse the workspace and inspect all built-in templates before configuring a single AI provider key.
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="servers/nextjs/public/create_presentation_card_1.png" width="220" alt="Pitch Deck Card Preview" />
-      <br />
-      <sub><b>Pitch Decks & GTM Strategy</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="servers/nextjs/public/create_presentation_card_2.png" width="220" alt="Annual Report Card Preview" />
-      <br />
-      <sub><b>Annual & Financial Reports</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="servers/nextjs/public/create_presentation_card_3.png" width="220" alt="Business Outcomes Card Preview" />
-      <br />
-      <sub><b>Executive Business Reviews</b></sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### 2. Multi-Layout Template Library & Custom Template V2 Studio
-
-![LumenPitch Template Library](docs/images/templates.png)
-
-The **Template Library** (`servers/nextjs/app/(presentation-generator)/templates`) manages both **Built-In** studio systems and **Custom Template V2** designs imported from your own PowerPoint files:
-- **16 Production-Ready Design Systems:** Over **400+ individual certified slide layouts** spanning 16 distinct visual themes (from *Civic* with 29 layouts and *Mosaic* with 34 layouts to *Dynamic* and *Executive* with 32 layouts each).
-- **Instant Filtering & Inspection:** Search by title or keyword (`⌘K`), inspect layout counts, and preview typography and color roles before generating.
-- **Custom `.pptx` to Template V2 Compiler (`New Template`):** Upload any existing corporate `.pptx` deck along with custom brand fonts. LumenPitch renders slide previews and runs four parallel vision-model passes—detecting charts/tables/gauges, classifying semantic components, identifying repeatable card grids, and calculating safe text capacity—to compile a reusable, schema-validated template.
-
----
-
-### 3. Privacy-First AI Provider Setup & Local Model Orchestration
-
-![LumenPitch AI Provider Setup](docs/images/setup.png)
-
-The **4-Step Provider Setup Wizard** (`Text Provider` → `Image Provider` → `Web Search` → `Finish Setup`) gives you total control over where your data and inference run:
-1. **Text Generation Settings:**
-   - **ChatGPT / Codex OAuth:** Sign in directly with your ChatGPT account on `localhost:1455` without managing API keys.
-   - **Local Inference:** Run 100% offline or on-premise with **Ollama**, **LM Studio**, **LiteLLM**, or any **OpenAI-compatible** local server (vLLM, llama.cpp).
-   - **Cloud AI Providers:** Native integrations for **OpenAI**, **Anthropic Claude**, **Google Gemini**, **Vertex AI**, **AWS Bedrock**, **Azure OpenAI**, **DeepSeek**, **OpenRouter**, **Fireworks**, **Together AI**, and **Cerebras**.
-   - **Advanced Reasoning Controls:** Fine-tune max output tokens, extended reasoning modes, thinking budgets, and OpenRouter zero-data-retention (`OPENROUTER_ZDR`) policies.
-2. **Image & Visual Asset Providers:** Connect **ComfyUI** (custom local JSON workflows), **OpenAI GPT-Image**, **Google Gemini**, **Open WebUI**, **Pexels**, or **Pixabay** with parallel image generation (`ENABLE_PARALLEL_IMAGE_GENERATION=true`).
-3. **Web Grounding & Search Engines:** Ground slide facts in real-time web citations using self-hosted **SearXNG**, **Tavily**, **Exa**, **Brave Search**, or **Serper**.
-
----
-
-### 4. Dual Presentation Generation Modes: `Standard` vs. `Smart`
-
-LumenPitch supports two distinct generation pipelines, configurable globally via `PRESENTATION_GENERATION_MODE=both|standard|smart` (see [`docs/presentation-generation-modes.md`](./docs/presentation-generation-modes.md)):
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="servers/nextjs/public/generate/standard-preview.svg" width="360" alt="LumenPitch Standard Generation Mode" />
-      <br />
-      <b>Standard Mode (Outline + Certified Templates)</b>
-      <p align="left">
-        <sub>Uses predefined, certified <code>1280×720</code> layouts for predictable brand compliance. Includes an interactive <b>Outline Review & Reordering</b> step, pairs each slide with the optimal layout schema from any Built-In or Custom V2 template, and hydrates text, charts, tables, and icons with strict geometry validation.</sub>
-      </p>
-    </td>
-    <td align="center" width="50%">
-      <img src="servers/nextjs/public/generate/smart-preview.svg" width="360" alt="LumenPitch Smart Generation Mode" />
-      <br />
-      <b>Smart Mode (Adaptive Real-Time Streaming)</b>
-      <p align="left">
-        <sub>Uses adaptive, content-responsive layouts that stream directly into the slide editor via Server-Sent Events (SSE). Ideal for rapid brainstorming, dynamic data storytelling, and zero-friction drafting without selecting a fixed template upfront.</sub>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 16 Bundled Studio Templates Gallery
-
-Every installation of LumenPitch ships with **16 curated presentation systems** stored in `templates/`. Each template includes dozens of specialized slide layouts (cover slides, KPI dashboards, comparison matrices, timelines, data charts, and executive summaries):
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="templates/civic/static/thumbnail.png" width="210" alt="Civic Template" />
-      <br />
-      <b>Civic</b> · <sub>29 Layouts</sub>
-      <br />
-      <sub>Policy, research & behavioral insights</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/dynamic/static/thumbnail.png" width="210" alt="Dynamic Template" />
-      <br />
-      <b>Dynamic</b> · <sub>32 Layouts</sub>
-      <br />
-      <sub>High-contrast GTM & strategic roadmaps</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/editorial/static/thumbnail.png" width="210" alt="Editorial Template" />
-      <br />
-      <b>Editorial</b> · <sub>24 Layouts</sub>
-      <br />
-      <sub>Annual reports, ESG & executive publications</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/executive/static/thumbnail.png" width="210" alt="Executive Template" />
-      <br />
-      <b>Executive</b> · <sub>32 Layouts</sub>
-      <br />
-      <sub>SaaS platforms, product launches & board decks</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <img src="templates/general/static/thumbnail.png" width="210" alt="General Template" />
-      <br />
-      <b>General</b> · <sub>12 Layouts</sub>
-      <br />
-      <sub>Clean all-purpose product & team overviews</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/horizon/static/thumbnail.png" width="210" alt="Horizon Template" />
-      <br />
-      <b>Horizon</b> · <sub>28 Layouts</sub>
-      <br />
-      <sub>warm architectural & portfolio showcases</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/landmark/static/thumbnail.png" width="210" alt="Landmark Template" />
-      <br />
-      <b>Landmark</b> · <sub>27 Layouts</sub>
-      <br />
-      <sub>Bold geometric layouts for capital & enterprise</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/modern/static/thumbnail.png" width="210" alt="Modern Template" />
-      <br />
-      <b>Modern</b> · <sub>10 Layouts</sub>
-      <br />
-      <sub>Crisp blue-accented startup pitch decks</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <img src="templates/momentum/static/thumbnail.png" width="210" alt="Momentum Template" />
-      <br />
-      <b>Momentum</b> · <sub>28 Layouts</sub>
-      <br />
-      <sub>Revenue velocity, QBRs & sales reports</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/mosaic/static/thumbnail.png" width="210" alt="Mosaic Template" />
-      <br />
-      <b>Mosaic</b> · <sub>34 Layouts</sub>
-      <br />
-      <sub>Creative campaigns & marketing performance</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/nova/static/thumbnail.png" width="210" alt="Nova Template" />
-      <br />
-      <b>Nova</b> · <sub>28 Layouts</sub>
-      <br />
-      <sub>Deep-tech, macro trends & future economy</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/pulse/static/thumbnail.png" width="210" alt="Pulse Template" />
-      <br />
-      <b>Pulse</b> · <sub>28 Layouts</sub>
-      <br />
-      <sub>Healthcare, clinical operations & planning</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <img src="templates/signal/static/thumbnail.png" width="210" alt="Signal Template" />
-      <br />
-      <b>Signal</b> · <sub>28+ Layouts</sub>
-      <br />
-      <sub>Digital growth, agency briefs & media</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/standard/static/thumbnail.png" width="210" alt="Standard Template" />
-      <br />
-      <b>Standard</b> · <sub>Classic Layouts</sub>
-      <br />
-      <sub>Editorial serif typography for formal pitches</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/swift/static/thumbnail.png" width="210" alt="Swift Template" />
-      <br />
-      <b>Swift</b> · <sub>Minimal Layouts</sub>
-      <br />
-      <sub>Lightweight minimalist slides for fast briefings</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="templates/verdant/static/thumbnail.png" width="210" alt="Verdant Template" />
-      <br />
-      <b>Verdant</b> · <sub>Data & Research</sub>
-      <br />
-      <sub>Organic emerald aesthetics for data storytelling</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Architecture & Tech Stack
-
-LumenPitch is architected as a decoupled, multi-target platform that runs identically inside a single unified Docker container (via Nginx + `start.js`), a local multi-process developer environment, or a packaged **Electron** desktop app.
-
-```mermaid
-flowchart TB
-    subgraph Client["Presentation Studio & Desktop Shell"]
-        UI["Next.js 16 + React Slide Studio<br/>(servers/nextjs)"]
-        Desktop["Electron Desktop Runtime<br/>(electron/)"]
-        MCP["MCP Client / AI Agents"]
-    end
-
-    subgraph Core["FastAPI Generation & Persistence Engine (servers/fastapi)"]
-        API["FastAPI REST & SSE Streaming API<br/>(server.py / api/v1/ppt)"]
-        Auth["Session Auth & Provider Config<br/>(USER_CONFIG_PATH)"]
-        DocParser["Document Ingestion & LiteParse OCR<br/>(@llamaindex/liteparse)"]
-        T2["Template V2 Vision Compiler<br/>(Multi-Pass VLM Certification)"]
-        Gen["Outline & Schema-Conforming<br/>Slide Hydration Engine"]
-        Mem["Contextual Memory Layer<br/>(Mem0 + FastEmbed + spaCy)"]
-        DB[("SQLModel + Alembic DB<br/>(SQLite / PostgreSQL)")]
-    end
-
-    subgraph Providers["Pluggable AI, Visual & Search Providers"]
-        LLMs["16+ LLM Backends<br/>(Ollama, OpenAI, Claude, Gemini, Bedrock, DeepSeek, OpenRouter)"]
-        ImgGen["Image & Icon Hydration<br/>(ComfyUI, GPT-Image, Gemini, Pexels, Pixabay)"]
-        Search["Web Grounding<br/>(SearXNG, Tavily, Exa, Brave, Serper)"]
-    end
-
-    subgraph Export["Presentation Export & Conversion Runtime"]
-        ExpEngine["Puppeteer Chromium + Export Core<br/>(@lumenpitch/export-core)"]
-        Outputs["Editable PPTX & High-DPI PDF Decks"]
-    end
-
-    Desktop --> UI
-    UI <-->|"REST + Server-Sent Events (SSE)"| API
-    MCP <-->|"Model Context Protocol"| API
-    API --> Auth
-    API --> DocParser
-    API --> T2
-    API --> Gen
-    API --> Mem
-    API <--> DB
-    T2 <-->|"Vision + Structured JSON"| LLMs
-    Gen <-->|"Structured Output / Streaming"| LLMs
-    Gen <--> ImgGen
-    Gen <--> Search
-    API --> ExpEngine
-    ExpEngine --> Outputs
-```
-
-### Component Breakdown
-
-| Directory | Responsibility | Key Technologies |
-| :--- | :--- | :--- |
-| `servers/nextjs/` | Web application, interactive slide canvas editor, Template V2 visual studio, provider onboarding wizard, and export triggers | Next.js `16.4.6`, React, TypeScript, Tailwind CSS, Redux Toolkit |
-| `servers/fastapi/` | REST & SSE streaming API, multi-LLM orchestration, Template V2 vision certification, Mem0 memory, MCP server, and persistence | Python `3.11`, FastAPI, SQLModel, Alembic, LiteLLM, Pydantic |
-| `electron/` | Cross-platform desktop packaging, lifecycle management, local process supervision, and IPC security boundaries | Electron, TypeScript, Electron Builder |
-| `templates/` | 16 bundled presentation template systems with certified slide layouts, static thumbnails, and vector assets | JSON Layout Schemas, SVG/PNG Assets |
-| `scripts/` | Template conversion utilities, export runtime synchronization (`sync-presentation-export.cjs`), and read-only diagnostics (`project-health.mjs`) | Node.js ESM/CJS, Python |
-| [`docs/`](./docs/) | Architectural specifications, Template V2 deep dive, generation modes guide, k6 load-testing telemetry, and validation reports | Markdown, Mermaid Diagrams |
-
-### Deep-Dive Documentation
-
-- **[`SPONSORS.md`](./SPONSORS.md)** — Hall of Patrons and institutional sponsors.
-- **[`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md)** — Core component boundaries, runtime contract, and verification commands.
-- **[`docs/PROJECT_STRUCTURE.md`](./docs/PROJECT_STRUCTURE.md)** — Repository folder map and contributor workflow rules.
-- **[`docs/template-v2.md`](./docs/template-v2.md)** — End-to-end architecture of the **Template V2 Vision Compiler** (how source `.pptx` decks and slide screenshots are analyzed in parallel to produce certified, schema-validated `1280×720` layouts).
-- **[`docs/presentation-generation-modes.md`](./docs/presentation-generation-modes.md)** — Complete guide to configuring `PRESENTATION_GENERATION_MODE` (`both`, `standard`, `smart`) across Docker, source deployments, and the MCP server.
-- **[`docs/amazon-bedrock.md`](./docs/amazon-bedrock.md)** — Enterprise configuration guide for AWS Bedrock authentication and model selection.
-- **[`docs/lumenpitch-resource-usage.md`](./docs/lumenpitch-resource-usage.md)** — 51-minute controlled **k6 concurrency & resource telemetry report** (16 complete 10–40 slide generation workflows across 4 concurrent virtual user waves with `0.00%` HTTP failure rate).
-- **[`docs/VALIDATION.md`](./docs/VALIDATION.md)** — Real test execution results (164 Next.js tests, 47 root converter/security tests, 40 FastAPI configuration tests, 14 Electron security tests).
-
----
-
-## Live Interactive Studio & Deployment Architecture
-
-> [!IMPORTANT]
-> **Proprietary Showcase Repository (`All Rights Reserved`):**
-> - **Interactive Live Web & Mobile App Studio:** Explore the studio UI right now at **[https://annorisfdez.github.io/lumenpitch/](https://annorisfdez.github.io/lumenpitch/)**
-> - **Proprietary Source Code:** This public repository hosts the architectural showcase, visual tour, template gallery, and technical documentation. The full-stack source code (`servers/nextjs/`, `servers/fastapi/`, `electron/`, `templates/`, `scripts/`, `Dockerfile`, and `docker-compose.yml`) is proprietary intellectual property (**All Rights Reserved**).
-> - **Commercial Licensing:** For enterprise deployments, white-label licensing, or custom integrations, please contact the author directly. See [`LICENSE`](./LICENSE).
-
-### Runtime Requirements (Licensed Deployments)
-
-- **Node.js** `22.12+` & **npm**
-- **Python** `3.11` & **[uv](https://github.com/astral-sh/uv)** (fast Python package & lockfile manager)
-
-### Deployment Overview
-
-Licensed distributions support both **local multi-process deployment** (FastAPI backend on port `8000` + Next.js studio interface on port `3000`) and **Docker Compose deployment** (production and development profiles in `docker-compose.yml`, with optional NVIDIA GPU passthrough via `production-gpu` and `development-gpu`).
-
-> [!IMPORTANT]
-> **Export Engine Contract (`@lumenpitch/export-core`):**
-> Exports and conversions require a compatible external export archive authorized by the operator. No proprietary export binary is bundled or downloaded from an unverified third party by default.
-> - For local builds, synchronize an authorized `.tgz` archive:
->   ```bash
->   EXPORT_CORE_ARCHIVE=/authorized/path/export-core.tgz npm run sync:presentation-export
->   npm run check:presentation-export
->   ```
-> - For Docker builds, set `EXPORT_CORE_DOWNLOAD_BASE` to an authorized release server you control, or provide the archive via a BuildKit secret.
-
----
-
-### Environment Configuration Reference (`.env`)
-
-All runtime storage paths (`APP_DATA_DIRECTORY`, `TEMP_DIRECTORY`, `USER_CONFIG_PATH`, and `DATABASE_URL`) are kept outside the Git working tree:
-
-```dotenv
-# Core Paths & Persistence
-APP_DATA_DIRECTORY=/tmp/lumenpitch-data
-TEMP_DIRECTORY=/tmp/lumenpitch-temp
-USER_CONFIG_PATH=/tmp/lumenpitch-data/userConfig.json
-DATABASE_URL=sqlite+aiosqlite:////tmp/lumenpitch-data/lumenpitch.db
-
-# Application Endpoints & Mode
-NEXT_PUBLIC_APP_NAME=LumenPitch
-NEXT_PUBLIC_FAST_API=http://localhost:8000
-NEXT_PUBLIC_URL=http://localhost:3000
-PRESENTATION_GENERATION_MODE=both   # Options: both | standard | smart
-```
-
----
-
-### Verification & Health Checks
-
-Run the built-in test suites and read-only diagnostics at any time:
-
-```bash
-# 1. Read-only structural & toolchain health check
-npm run doctor
-
-# 2. Root template-converter, security & metadata tests (47 tests)
-npm test
-
-# 3. Next.js frontend unit tests, typecheck & production build (164 tests)
-cd servers/nextjs
-npm test
-npx tsc --noEmit
-npm run build
-
-# 4. FastAPI backend test suite (Python 3.11)
-cd ../fastapi
-uv sync --locked --dev
-uv run --locked python -m pytest
-
-# 5. Electron desktop typecheck & security boundary tests (14 tests)
-cd ../../electron
-npm run typecheck
-npm run test:security
-```
-
----
-
-## Roadmap
-
-- [x] **Multi-Provider LLM Engine** — 16+ cloud and local providers (Ollama, LM Studio, OpenAI, Anthropic, Gemini, Bedrock, Vertex, Azure, DeepSeek, OpenRouter, Cerebras).
-- [x] **Template V2 Vision Compiler** — Multi-pass vision-language certification pipeline converting `.pptx` files into schema-validated layouts.
-- [x] **16 Studio Design Systems** — 400+ built-in slide layouts across 16 professional themes.
-- [x] **Dual Generation Workflows** — Standard outline-driven mode and Smart real-time SSE streaming mode.
-- [x] **Model Context Protocol (MCP) Server** — Expose LumenPitch deck generation tools directly to external AI agents.
-- [ ] **Collaborative Multi-User Workspaces** — Real-time cursor presence and role-based slide commenting.
-- [ ] **Interactive Chart & Live Data Connectors** — Direct SQL / CSV / REST bindings for auto-updating chart slides.
-- [ ] **Plugin SDK for Custom Slide Widgets** — Extensible React component registry for domain-specific visual blocks.
-
----
-
-## Contributing
-
-Bug reports, security audits, and feedback on the live studio showcase are warmly welcomed! Please review:
-
-1. **[`AGENTS.md`](./AGENTS.md)** — Collaboration guidelines and component boundaries.
-2. **[`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md)** — System architecture and runtime verification rules.
-3. **[`docs/PROJECT_STRUCTURE.md`](./docs/PROJECT_STRUCTURE.md)** — Folder map and documentation structure.
-
----
-
-## Star This Repository
-
-If **LumenPitch** inspires your local AI presentation workflows:
-
-- **Give this repository a Star on GitHub** (top-right corner) — it helps more developers and creators discover LumenPitch!
-- **Share LumenPitch** on X (Twitter), Hacker News, Reddit (`r/LocalLLaMA`, `r/selfhosted`), and LinkedIn.
-
----
-
-## License & Attribution
-
-**Proprietary Software — All Rights Reserved.** Public showcase viewing rights and proprietary restrictions are governed by [`LICENSE`](./LICENSE). See [`SPONSORS.md`](./SPONSORS.md) and [`NOTICE`](./NOTICE) for sponsorship acknowledgments and third-party notices.
 
 <div align="center">
+  <a href="https://annorisfdez.github.io/lumenpitch/">
+    <img src="./docs/lumenpitch-demo.gif" alt="LumenPitch AI presentation studio walkthrough" width="100%" />
+  </a>
   <br />
-  <img src="docs/images/lumenpitch-logo.svg" width="42" height="42" alt="LumenPitch Mark" />
-  <br />
-  <sub><b>LumenPitch</b> — Clear ideas. Presentations that connect.</sub>
+  <sub><em>Live AI Presentation Studio preview — <a href="https://annorisfdez.github.io/lumenpitch/">open the interactive demo</a>.</em></sub>
 </div>
+
+---
+
+## What It Does
+
+**LumenPitch** is a self-hosted **AI Presentation Studio** combining a **Next.js 16** slide canvas editor, a **FastAPI + SQLModel** orchestration engine, an **Electron** desktop shell, and **16 bundled design systems** spanning 400+ structured slide layouts. It ingests PDF, DOCX, PPTX, and text documents, pairs them with optional live web grounding, and generates editable presentations in either **Standard Mode** (outline review with certified layouts) or **Smart Mode** (real-time streaming adaptive slides).
+
+---
+
+## What Problem It Solves
+
+Cloud slide generators lock internal business documents inside third-party platforms, restrict users to a single vendor's language model, and produce repetitive templates that require heavy manual reformatting. **LumenPitch** solves this by putting document parsing, provider selection (local **Ollama** or cloud APIs), custom `.pptx` vision-based template compilation, and layout geometry validation under your own control.
+
+---
+
+## Who It's For
+
+- **Consultants, founders, and SMB teams** turning reports, briefs, and research notes into executive-ready decks quickly.
+- **Privacy-conscious organizations** running local inference with **Ollama**, **LM Studio**, or **vLLM** instead of uploading confidential decks to SaaS tools.
+- **Design and product teams** converting existing corporate `.pptx` decks into reusable, schema-validated slide templates.
+
+---
+
+## Key Features
+
+- **Creative Studio Workspace (`My Workspace`):** Upload source documents, adjust slide counts, toggle web grounding, and manage decks in grid or executive list views.
+- **16 Bundled Studio Design Systems (400+ Layouts):** Built-in themes (*Civic*, *Dynamic*, *Editorial*, *Executive*, *Horizon*, *Landmark*, *Momentum*, *Mosaic*, and more) tailored for pitch decks, QBRs, and financial reports.
+- **Custom `.pptx` Template V2 Vision Compiler:** Analyzes uploaded PowerPoint decks across parallel vision passes to detect charts, grids, and safe text bounds—producing reusable certified templates.
+- **Dual Generation Engine (`Standard` & `Smart`):** Choose outline-first brand compliance or adaptive real-time Server-Sent Events (SSE) slide streaming.
+- **16+ Local & Cloud AI Providers:** 4-step setup wizard connecting **Ollama**, **LM Studio**, **OpenAI**, **Anthropic Claude**, **Google Gemini**, **AWS Bedrock**, **DeepSeek**, **OpenRouter**, **ComfyUI**, and **SearXNG**.
+- **Built-in MCP Server Support:** Exposes slide generation tools to external AI agents via the Model Context Protocol.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Web Studio UI** | Next.js 16, React, TypeScript, Tailwind CSS, Redux Toolkit |
+| **Backend & Orchestration** | Python 3.11, FastAPI, SQLModel, Alembic, LiteLLM, Pydantic |
+| **Desktop Shell** | Electron, TypeScript, Electron Builder |
+| **Document & Vision Pipeline** | LiteParse OCR/PDF ingestion + multi-pass Template V2 VLM compiler |
+| **AI & Search Backends** | Ollama, OpenAI, Claude, Gemini, ComfyUI, SearXNG, Tavily, Exa |
+| **Hosting** | GitHub Pages (`gh-pages` interactive studio preview) |
+
+---
+
+## Live Demo
+
+Explore the live interactive studio here: **[https://annorisfdez.github.io/lumenpitch/](https://annorisfdez.github.io/lumenpitch/)**
+
+**What to try:**
+1. Open the **Creative Studio Workspace** to explore document upload flows, grid/list switching, and presentation launch cards.
+2. Browse the **Template Library** to inspect the 16 bundled design systems and layout counts.
+3. Step through the **4-Step AI Provider Setup Wizard** to see how local and cloud text, image, and web-search providers are configured.
+
+---
+
+## How to Install & Run Locally
+
+### Option 1 — Run the deployed interactive studio preview locally (quickest)
+
+```bash
+git clone --branch gh-pages https://github.com/annorisfdez/lumenpitch.git
+cd lumenpitch
+npx serve .
+```
+
+Open the local URL printed in your terminal (typically `http://localhost:3000`).
+
+### Option 2 — Inspect the public showcase repository
+
+```bash
+git clone https://github.com/annorisfdez/lumenpitch.git
+cd lumenpitch
+```
+
+The `main` branch hosts the documentation, animated demo GIF, studio screenshots (`docs/images/`), and bundled template thumbnails (`templates/*/static/thumbnail.png`). Full-stack server source deployment requires a licensed environment (`Node.js 22.12+` and `Python 3.11` with `uv`).
+
+---
+
+## Key Screenshots
+
+### Studio Workspace, Templates & Provider Setup
+
+| Creative Studio Workspace | 16 Studio Design Systems |
+| :---: | :---: |
+| <img src="./docs/images/dashboard.png" alt="LumenPitch Creative Studio Workspace" width="420" /> | <img src="./docs/images/templates.png" alt="LumenPitch Template Library" width="420" /> |
+
+<div align="center">
+  <p><strong>4-Step AI Provider Setup Wizard</strong></p>
+  <img src="./docs/images/setup.png" alt="LumenPitch AI Provider Setup Wizard" width="680" />
+</div>
+
+### Sample Bundled Design System Thumbnails
+
+| Civic (29 Layouts) | Dynamic (32 Layouts) | Editorial (24 Layouts) | Executive (32 Layouts) |
+| :---: | :---: | :---: | :---: |
+| <img src="./templates/civic/static/thumbnail.png" alt="Civic Template Thumbnail" width="195" /> | <img src="./templates/dynamic/static/thumbnail.png" alt="Dynamic Template Thumbnail" width="195" /> | <img src="./templates/editorial/static/thumbnail.png" alt="Editorial Template Thumbnail" width="195" /> | <img src="./templates/executive/static/thumbnail.png" alt="Executive Template Thumbnail" width="195" /> |
+
+---
+
+## What I Learned Building It
+
+- **Schema-enforced slide generation:** Pairing structured LLM outputs with certified `1280×720` layout geometry prevented overflowing text boxes and broken charts during generation.
+- **Vision-assisted template compilation:** Splitting `.pptx` slide analysis into parallel passes for charts, card grids, and safe text capacity produced noticeably cleaner reusable templates.
+- **Decoupled streaming architecture:** Combining REST endpoints with **SSE streaming** kept outline editing snappy while allowing adaptive **Smart Mode** slides to render progressively.
+- **Zero-key onboarding UX:** Letting visitors browse the studio and all 16 themes before configuring provider keys lowered friction during first evaluation.
+
+---
+
+## Project Status & Future Improvements
+
+**Current status:** Public interactive studio preview is live on GitHub Pages (`gh-pages`), backed by the documented multi-LLM Next.js 16 + FastAPI + Electron architecture and 16 bundled design systems.
+
+**Planned improvements:**
+- **Collaborative multi-user workspaces** with live cursor presence and inline slide comments.
+- **Live data connectors** (CSV, SQL, and REST) for auto-updating chart slides.
+- **Plugin SDK** for adding custom domain-specific slide widgets and brand blocks.
+- Expanded **one-click local model presets** tuned for fast slide outlining on consumer laptops.
